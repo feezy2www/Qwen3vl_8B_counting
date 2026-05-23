@@ -1,0 +1,17 @@
+{
+  "question_id": "005-1",
+  "duration": "short",
+  "domain": "Knowledge",
+  "sub_category": "Humanity & History",
+  "videoID": "24i4ncHuf6A",
+  "question": "According to the video, how many individuals were in the car when Archduke Franz Ferdinand was assassinated?",
+  "options": "A. Three. | B. Two. | C. One. | D. Four.",
+  "answer": "A",
+  "baseline_prediction": "A",
+  "highres_prediction": "B",
+  "baseline_correct": true,
+  "highres_correct": false,
+  "video_path": "Video-MME/extracted/data/24i4ncHuf6A.mp4",
+  "note": "Raw video is not redistributed in this repository; this path documents the expected local Video-MME layout.",
+  "highres_response": "B"
+}

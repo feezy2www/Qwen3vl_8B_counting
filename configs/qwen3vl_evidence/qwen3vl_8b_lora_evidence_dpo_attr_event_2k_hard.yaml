@@ -1,0 +1,52 @@
+### model
+model_name_or_path: Qwen/Qwen3-VL-8B-Instruct
+adapter_name_or_path: saves/qwen3-vl-8b/lora/evidence-sft-attr-event-2k
+image_max_pixels: 65536
+video_max_pixels: 16384
+video_fps: 1.0
+video_maxlen: 64
+trust_remote_code: true
+flash_attn: auto
+
+### method
+stage: dpo
+do_train: true
+finetuning_type: lora
+lora_rank: 16
+lora_target: all
+pref_beta: 0.1
+pref_loss: sigmoid
+freeze_vision_tower: true
+freeze_multi_modal_projector: true
+
+### dataset
+dataset: qwen3vl_llava_video_evidence_attr_event_dpo_2k
+template: qwen3_vl_nothink
+cutoff_len: 2048
+max_samples: 2000
+preprocessing_num_workers: 8
+dataloader_num_workers: 2
+overwrite_cache: true
+
+### output
+output_dir: saves/qwen3-vl-8b/lora/evidence-dpo-attr-event-2k-hard
+logging_steps: 10
+save_steps: 250
+plot_loss: true
+overwrite_output_dir: true
+save_only_model: false
+report_to: none
+use_swanlab: true
+swanlab_project: qwen3vl-video
+swanlab_run_name: qwen3vl-8b-evidence-dpo-attr-event-2k-hard
+
+### train
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+learning_rate: 5.0e-6
+num_train_epochs: 1.0
+lr_scheduler_type: cosine
+warmup_ratio: 0.05
+bf16: true
+ddp_timeout: 180000000
+resume_from_checkpoint: null

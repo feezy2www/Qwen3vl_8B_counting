@@ -1,0 +1,46 @@
+### model
+model_name_or_path: Qwen/Qwen3-VL-8B-Instruct
+image_max_pixels: 65536
+video_max_pixels: 16384
+video_fps: 1.0
+video_maxlen: 4
+trust_remote_code: true
+flash_attn: auto
+
+### method
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_rank: 8
+lora_target: all
+freeze_vision_tower: true
+freeze_multi_modal_projector: true
+
+### dataset
+dataset: qwen3vl_toy_video_qa
+template: qwen3_vl_nothink
+cutoff_len: 1024
+max_samples: 5
+preprocessing_num_workers: 1
+dataloader_num_workers: 0
+overwrite_cache: true
+
+### output
+output_dir: saves/qwen3-vl-8b/lora/toy-smoke
+logging_steps: 1
+save_steps: 5
+plot_loss: true
+overwrite_output_dir: true
+save_only_model: false
+report_to: none
+
+### train
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 1
+learning_rate: 1.0e-4
+max_steps: 5
+lr_scheduler_type: cosine
+warmup_ratio: 0.0
+bf16: true
+ddp_timeout: 180000000
+resume_from_checkpoint: null

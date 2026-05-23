@@ -1,0 +1,23 @@
+{
+  "source_dir": "data/LLaVA-Video-178K/0_30_s_academic_v0_1",
+  "sft_output": "data/qwen3vl_llava_video_evidence_attr_event_2k.json",
+  "dpo_output": "data/qwen3vl_llava_video_evidence_attr_event_dpo_2k.json",
+  "num_candidates": 2469,
+  "num_dpo_candidates": 2469,
+  "num_sft_samples": 2000,
+  "num_dpo_samples": 2000,
+  "candidate_counts": {
+    "attribute_constrained_count": 2230,
+    "event_count": 239
+  },
+  "sft_counts": {
+    "event_count": 239,
+    "attribute_constrained_count": 1761
+  },
+  "dpo_counts": {
+    "attribute_constrained_count": 1761,
+    "event_count": 239
+  },
+  "strict_video_exists": true,
+  "rejected_mode": "hard"
+}

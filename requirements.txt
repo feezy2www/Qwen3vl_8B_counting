@@ -1,0 +1,12 @@
+# Core runtime is provided by LLaMA-Factory.
+# Versions below reflect the environment used for these experiments.
+torch==2.6.0
+transformers==5.6.0
+accelerate==1.11.0
+peft==0.18.1
+qwen-vl-utils==0.0.14
+decord==0.6.0
+pandas
+pyarrow
+ffmpeg-python
+openai-whisper

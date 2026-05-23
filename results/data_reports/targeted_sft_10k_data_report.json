@@ -1,0 +1,25 @@
+{
+  "output": "data/qwen3vl_llava_video_targeted_10k.json",
+  "num_samples": 10000,
+  "strict_video_exists": true,
+  "bucket_candidates": {
+    "counting": 14222,
+    "general": 15978,
+    "ocr_detail": 6354,
+    "sports_action": 1308,
+    "temporal": 28344
+  },
+  "selected_categories": {
+    "counting": 3772,
+    "ocr_detail": 1601,
+    "temporal": 2577,
+    "general": 1577,
+    "sports_action": 473
+  },
+  "selected_source_files": {
+    "0_30_s_academic_oe_v0_1_qa_processed.json": 7541,
+    "0_30_s_academic_v0_1_cap_processed.json": 1334,
+    "0_30_s_academic_mc_v0_1_qa_processed.json": 1125
+  },
+  "missing_videos": 0
+}

@@ -1,0 +1,44 @@
+{
+  "output": "outputs/videomme/counting_structured/evidence_sft_structured_attr_event.jsonl",
+  "manifest": "data/Video-MME-counting/typed_eval/attribute_event_combined.jsonl",
+  "prompt_mode": "structured_evidence",
+  "adapter_name_or_path": "saves/qwen3-vl-8b/lora/evidence-sft-attr-event-2k",
+  "video_fps": 1.0,
+  "video_maxlen": 64,
+  "video_max_pixels": 16384,
+  "overall": {
+    "total": 110,
+    "correct": 33,
+    "accuracy": 0.3,
+    "fixed_vs_base": 18,
+    "broken_vs_base": 25,
+    "json_parse_success": 110,
+    "json_parse_rate": 1.0,
+    "count_consistency_available": 110,
+    "count_consistency_rate": 1.0
+  },
+  "by_type": {
+    "attribute_constrained_count": {
+      "total": 63,
+      "correct": 19,
+      "accuracy": 0.30158730158730157,
+      "fixed_vs_base": 10,
+      "broken_vs_base": 14,
+      "json_parse_success": 63,
+      "json_parse_rate": 1.0,
+      "count_consistency_available": 63,
+      "count_consistency_rate": 1.0
+    },
+    "event_count": {
+      "total": 47,
+      "correct": 14,
+      "accuracy": 0.2978723404255319,
+      "fixed_vs_base": 8,
+      "broken_vs_base": 11,
+      "json_parse_success": 47,
+      "json_parse_rate": 1.0,
+      "count_consistency_available": 47,
+      "count_consistency_rate": 1.0
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "num_examples": 220,
+  "overall": {
+    "base": {
+      "correct": 84,
+      "total": 220,
+      "accuracy": 0.38181818181818183
+    },
+    "lora_v1": {
+      "correct": 98,
+      "total": 220,
+      "accuracy": 0.44545454545454544
+    },
+    "lora_epoch2": {
+      "correct": 95,
+      "total": 220,
+      "accuracy": 0.4318181818181818
+    }
+  },
+  "by_duration": {
+    "short": {
+      "base": {
+        "correct": 50,
+        "total": 125,
+        "accuracy": 0.4
+      },
+      "lora_v1": {
+        "correct": 64,
+        "total": 125,
+        "accuracy": 0.512
+      },
+      "lora_epoch2": {
+        "correct": 61,
+        "total": 125,
+        "accuracy": 0.488
+      }
+    },
+    "medium": {
+      "base": {
+        "correct": 34,
+        "total": 95,
+        "accuracy": 0.35789473684210527
+      },
+      "lora_v1": {
+        "correct": 34,
+        "total": 95,
+        "accuracy": 0.35789473684210527
+      },
+      "lora_epoch2": {
+        "correct": 34,
+        "total": 95,
+        "accuracy": 0.35789473684210527
+      }
+    }
+  },
+  "matrix_vs_base": {
+    "all": {
+      "fixed": 39,
+      "broken": 28,
+      "kept_correct": 56,
+      "both_wrong": 97
+    },
+    "short": {
+      "fixed": 23,
+      "broken": 12,
+      "kept_correct": 38,
+      "both_wrong": 52
+    },
+    "medium": {
+      "fixed": 16,
+      "broken": 16,
+      "kept_correct": 18,
+      "both_wrong": 45
+    }
+  },
+  "matrix_vs_v1": {
+    "all": {
+      "fixed": 8,
+      "broken": 11,
+      "kept_correct": 87,
+      "both_wrong": 114
+    },
+    "short": {
+      "fixed": 3,
+      "broken": 6,
+      "kept_correct": 58,
+      "both_wrong": 58
+    },
+    "medium": {
+      "fixed": 5,
+      "broken": 5,
+      "kept_correct": 29,
+      "both_wrong": 56
+    }
+  },
+  "case_dir": "outputs/videomme/lora_epoch2_counting_case_lists"
+}

@@ -1,0 +1,41 @@
+{
+  "sft": {
+    "num_rows": 2000,
+    "errors": {},
+    "count_types": {
+      "event_count": 239,
+      "attribute_constrained_count": 1761
+    },
+    "answers": {
+      "C": 530,
+      "A": 516,
+      "D": 492,
+      "B": 462
+    }
+  },
+  "dpo": {
+    "num_rows": 2000,
+    "errors": {},
+    "chosen_answers": {
+      "A": 505,
+      "D": 490,
+      "C": 539,
+      "B": 466
+    },
+    "rejected_answers": {
+      "D": 468,
+      "A": 529,
+      "B": 541,
+      "C": 462
+    },
+    "chosen_types": {
+      "attribute_constrained_count": 1761,
+      "event_count": 239
+    },
+    "rejected_types": {
+      "attribute_constrained_count": 1761,
+      "event_count": 239
+    },
+    "same_answer_pairs": 0
+  }
+}

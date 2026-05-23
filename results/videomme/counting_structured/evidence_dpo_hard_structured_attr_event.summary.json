@@ -1,0 +1,44 @@
+{
+  "output": "outputs/videomme/counting_structured/evidence_dpo_hard_structured_attr_event_gpu.jsonl",
+  "manifest": "data/Video-MME-counting/typed_eval/attribute_event_combined.jsonl",
+  "prompt_mode": "structured_evidence",
+  "adapter_name_or_path": "saves/qwen3-vl-8b/lora/evidence-dpo-attr-event-2k-hard",
+  "video_fps": 1.0,
+  "video_maxlen": 64,
+  "video_max_pixels": 16384,
+  "overall": {
+    "total": 110,
+    "correct": 32,
+    "accuracy": 0.2909090909090909,
+    "fixed_vs_base": 19,
+    "broken_vs_base": 27,
+    "json_parse_success": 110,
+    "json_parse_rate": 1.0,
+    "count_consistency_available": 110,
+    "count_consistency_rate": 0.990909090909091
+  },
+  "by_type": {
+    "attribute_constrained_count": {
+      "total": 63,
+      "correct": 18,
+      "accuracy": 0.2857142857142857,
+      "fixed_vs_base": 10,
+      "broken_vs_base": 15,
+      "json_parse_success": 63,
+      "json_parse_rate": 1.0,
+      "count_consistency_available": 63,
+      "count_consistency_rate": 0.9841269841269841
+    },
+    "event_count": {
+      "total": 47,
+      "correct": 14,
+      "accuracy": 0.2978723404255319,
+      "fixed_vs_base": 9,
+      "broken_vs_base": 12,
+      "json_parse_success": 47,
+      "json_parse_rate": 1.0,
+      "count_consistency_available": 47,
+      "count_consistency_rate": 1.0
+    }
+  }
+}

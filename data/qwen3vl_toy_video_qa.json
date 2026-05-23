@@ -1,0 +1,62 @@
+[
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<video>What color is the square and which direction does it move?"
+      },
+      {
+        "role": "assistant",
+        "content": "The square is red and it moves from left to right."
+      }
+    ],
+    "videos": [
+      "qwen3vl_toy_videos/red_square_left_to_right.mp4"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<video>Which colored block appears first, and which appears second?"
+      },
+      {
+        "role": "assistant",
+        "content": "The green block appears first, followed by the blue block."
+      }
+    ],
+    "videos": [
+      "qwen3vl_toy_videos/green_then_blue.mp4"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<video>How many yellow boxes are visible near the end of the video?"
+      },
+      {
+        "role": "assistant",
+        "content": "Three yellow boxes are visible near the end of the video."
+      }
+    ],
+    "videos": [
+      "qwen3vl_toy_videos/three_yellow_boxes.mp4"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<video>What simple scene is shown in the video?"
+      },
+      {
+        "role": "assistant",
+        "content": "The video shows a purple block and includes an audio track for the speech-transcription test."
+      }
+    ],
+    "videos": [
+      "qwen3vl_toy_videos/purple_triangle_with_audio.mp4"
+    ]
+  }
+]

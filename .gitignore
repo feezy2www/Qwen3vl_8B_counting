@@ -1,0 +1,34 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Local environments
+.env
+.venv/
+venv/
+
+# Large experiment artifacts
+saves/
+outputs/**/*.jsonl
+outputs/**/*.log
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# Raw media and datasets
+*.mp4
+*.mkv
+*.webm
+*.avi
+*.wav
+*.flac
+*.mp3
+data/raw/
+data/videos/
+data/Video-MME/
+data/LLaVA-Video-178K/
+
+# Keep curated sample image/case files tracked.
+!sample_cases/**/*.jpg
+!sample_cases/**/*.json

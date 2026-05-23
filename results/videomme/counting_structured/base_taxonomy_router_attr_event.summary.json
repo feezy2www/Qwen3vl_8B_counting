@@ -1,0 +1,44 @@
+{
+  "output": "outputs/videomme/counting_structured/base_taxonomy_router_attr_event.jsonl",
+  "manifest": "data/Video-MME-counting/typed_eval/attribute_event_combined.jsonl",
+  "prompt_mode": "taxonomy_router",
+  "adapter_name_or_path": null,
+  "video_fps": 1.0,
+  "video_maxlen": 64,
+  "video_max_pixels": 16384,
+  "overall": {
+    "total": 110,
+    "correct": 41,
+    "accuracy": 0.37272727272727274,
+    "fixed_vs_base": 21,
+    "broken_vs_base": 20,
+    "json_parse_success": 103,
+    "json_parse_rate": 0.9363636363636364,
+    "count_consistency_available": 103,
+    "count_consistency_rate": 0.8543689320388349
+  },
+  "by_type": {
+    "attribute_constrained_count": {
+      "total": 63,
+      "correct": 23,
+      "accuracy": 0.36507936507936506,
+      "fixed_vs_base": 9,
+      "broken_vs_base": 9,
+      "json_parse_success": 61,
+      "json_parse_rate": 0.9682539682539683,
+      "count_consistency_available": 61,
+      "count_consistency_rate": 0.8852459016393442
+    },
+    "event_count": {
+      "total": 47,
+      "correct": 18,
+      "accuracy": 0.3829787234042553,
+      "fixed_vs_base": 12,
+      "broken_vs_base": 11,
+      "json_parse_success": 42,
+      "json_parse_rate": 0.8936170212765957,
+      "count_consistency_available": 42,
+      "count_consistency_rate": 0.8095238095238095
+    }
+  }
+}
